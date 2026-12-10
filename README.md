@@ -36,3 +36,6 @@ Git Version: 2.56.0
 
 Main Findings: 
 
+When compared to all other physiochemical qualities of the Portuguese "Vinho Verde" wine, alcohol content seemed to have the strongest associated correlation with wine quality score. An analysis betwene red and white wine types show that there was not a statistically significant difference between wine quality and wine type so, wine type was not included in the regression model. After fitting the model, there was a positive relationship between alcohol content and wine quality score. On average, for every 1 percent increase in alchohol content, there was an associated increase of 0.32531 in wine quality score. Model diagnostic plots did not show major departure from the conditions of the simple linear regression model. 
+
+
