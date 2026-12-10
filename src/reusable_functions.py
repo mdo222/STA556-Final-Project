@@ -1,5 +1,7 @@
 import pandas as pd
 import numpy as np
+from matplotlib.figure import Figure
+from pathlib import Path
 
 #Get the columns that needed for analysis
 def get_columns (
@@ -30,3 +32,19 @@ def make_columns(
     df_new[column_name] = column_value
 
     return df_new
+
+#Create a function to save figures:
+
+def save_figure(
+        figure_name: Figure,
+        figure_filename: str,
+        folder = "../../figures"
+):
+    """ Input a figure name, the filename of that figure, and then the designated figures folder to save a figure to that location
+    """
+
+    figure_path = Path(folder)/figure_filename
+
+    figure_name.savefig(figure_path,
+                        dpi=300,
+                        bbox_inches= "tight")

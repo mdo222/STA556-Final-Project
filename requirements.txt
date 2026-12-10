@@ -5,3 +5,4 @@ jupyter
 ipykernel
 seaborn
 plotnine
+pathlib
